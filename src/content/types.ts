@@ -54,6 +54,42 @@ export interface Capability extends ContentMeta {
   highlights: string[];
 }
 
+export type ProductAvailability =
+  | "stocked-locally"
+  | "sourced-on-request"
+  | "unconfirmed";
+
+export interface ProductImage {
+  src: string;
+  alt: string;
+  /** True when the asset is stock/illustrative, not a Drais or OEM product photo. */
+  illustrative: boolean;
+}
+
+export interface ProductVariant {
+  name: string;
+  description?: string;
+}
+
+/** Only publish rows when the value is verified against approved documentation. */
+export interface ProductSpecification {
+  label: string;
+  value: string;
+  verified: boolean;
+}
+
+export interface ProductDocument {
+  title: string;
+  href: string;
+  type: "datasheet" | "certificate" | "brochure" | "other";
+}
+
+export interface ProductManufacturer {
+  name: string;
+  /** Relationship status — never imply authorised distributorship without approval. */
+  note: string;
+}
+
 export interface Product extends ContentMeta {
   slug: string;
   category: ProductCategorySlug;
@@ -61,6 +97,17 @@ export interface Product extends ContentMeta {
   manufacturerNote: string;
   characteristics: string[];
   industrySlugs: IndustrySlug[];
+  /** Category-appropriate imagery; prefer approved OEM/product photos when available. */
+  image?: ProductImage;
+  variants?: ProductVariant[];
+  specifications?: ProductSpecification[];
+  documents?: ProductDocument[];
+  manufacturers?: ProductManufacturer[];
+  /**
+   * Stocked locally vs sourced on request.
+   * Default to `unconfirmed` until warehouse / sourcing policy is approved.
+   */
+  availability: ProductAvailability;
 }
 
 export interface Project extends ContentMeta {

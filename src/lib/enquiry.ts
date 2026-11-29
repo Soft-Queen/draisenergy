@@ -39,7 +39,11 @@ async function deliver(
       email: payload.email,
       organisation: payload.organisation,
       industryOrService: payload.industryOrService,
+      manufacturer: payload.manufacturer,
       subject: payload.subject,
+      location: payload.location,
+      quantity: payload.quantity,
+      incoterms: payload.incoterms,
     });
     return { ok: true, mode: "mock", reference: referenceId(type) };
   }

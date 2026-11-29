@@ -42,6 +42,11 @@ export const productCategories: {
   },
 ];
 
+/**
+ * Product imagery uses licensed illustrative stock already in `public/images/`.
+ * These do NOT depict specific OEM SKUs or Drais inventory — replace with approved
+ * product photography before claiming model-accurate visuals.
+ */
 export const products: Product[] = [
   {
     id: "prod-ups",
@@ -65,6 +70,16 @@ export const products: Product[] = [
       "Technical datasheets available on approved request",
     ],
     industrySlugs: ["power-and-renewables", "telecommunications", "oil-and-gas"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/power-energy.jpg",
+      alt: "Illustrative power infrastructure photography — not a specific UPS model",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
   {
     id: "prod-cable-glands",
@@ -84,6 +99,16 @@ export const products: Product[] = [
       "Specification support on request",
     ],
     industrySlugs: ["oil-and-gas", "power-and-renewables"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/electrical.jpg",
+      alt: "Illustrative electrical installation photography — not a specific gland or cleat SKU",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
   {
     id: "prod-cable-trays",
@@ -103,6 +128,16 @@ export const products: Product[] = [
       "Quotation by project specification",
     ],
     industrySlugs: ["oil-and-gas", "power-and-renewables", "telecommunications"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/engineering-detail.jpg",
+      alt: "Illustrative industrial detailing photography — not a specific cable tray system",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
   {
     id: "prod-motors",
@@ -122,6 +157,16 @@ export const products: Product[] = [
       "Technical clarification during RFQ",
     ],
     industrySlugs: ["power-and-renewables", "oil-and-gas"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/procurement.jpg",
+      alt: "Illustrative industrial equipment photography — not a specific motor model",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
   {
     id: "prod-earthing",
@@ -141,6 +186,16 @@ export const products: Product[] = [
       "Standards discussion during enquiry",
     ],
     industrySlugs: ["power-and-renewables", "telecommunications", "oil-and-gas"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/power-energy.jpg",
+      alt: "Illustrative power site photography — not a specific earthing product",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
   {
     id: "prod-fire-gas",
@@ -160,6 +215,16 @@ export const products: Product[] = [
       "No fabricated SKUs or ratings published",
     ],
     industrySlugs: ["oil-and-gas", "power-and-renewables"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/oil-gas.jpg",
+      alt: "Illustrative process facility photography — not a specific fire and gas instrument",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
   {
     id: "prod-lighting",
@@ -179,6 +244,16 @@ export const products: Product[] = [
       "Datasheets on approved request",
     ],
     industrySlugs: ["oil-and-gas", "power-and-renewables", "telecommunications"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/electrical.jpg",
+      alt: "Illustrative electrical facility photography — not a specific lighting fixture",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
   {
     id: "prod-security",
@@ -198,6 +273,16 @@ export const products: Product[] = [
       "Integration discussed during project enquiry",
     ],
     industrySlugs: ["telecommunications", "power-and-renewables"],
+    availability: "unconfirmed",
+    image: {
+      src: "/images/telecoms.jpg",
+      alt: "Illustrative telecommunications infrastructure photography — not a specific security system",
+      illustrative: true,
+    },
+    variants: [],
+    specifications: [],
+    documents: [],
+    manufacturers: [],
   },
 ];
 
@@ -218,3 +303,9 @@ export function getProductsByCategory(category?: ProductCategorySlug) {
 export function getCategory(slug: string) {
   return productCategories.find((item) => item.slug === slug);
 }
+
+export const availabilityLabels: Record<Product["availability"], string> = {
+  "stocked-locally": "Stocked locally",
+  "sourced-on-request": "Sourced on request",
+  unconfirmed: "Availability confirmed during quotation",
+};

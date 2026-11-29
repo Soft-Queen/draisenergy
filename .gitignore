@@ -12,10 +12,18 @@
 
 # testing
 /coverage
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# ad-hoc review screenshots (not visual baselines)
+/screenshots/
 
 # next.js
 /.next/
 /out/
+/.static-export-park/
 
 # production
 /build
