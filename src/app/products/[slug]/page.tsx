@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/layout/PageHero";
+import { ProductGallery } from "@/components/products/ProductGallery";
 import { Button } from "@/components/ui/Button";
 import {
   availabilityLabels,
@@ -47,6 +47,13 @@ export default async function ProductDetailPage({ params }: Props) {
   const documents = product.documents ?? [];
   const variants = product.variants ?? [];
   const manufacturers = product.manufacturers ?? [];
+  const galleryImages = product.image
+    ? [product.image, ...(product.gallery ?? [])]
+    : (product.gallery ?? []);
+  const overview = product.overview ?? [];
+  const standards = product.standards ?? [];
+  const rfqChecklist = product.rfqChecklist ?? [];
+  const faqs = product.faqs ?? [];
 
   return (
     <>
@@ -63,22 +70,33 @@ export default async function ProductDetailPage({ params }: Props) {
       <section className="section">
         <div className="container grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            {product.image ? (
-              <figure className="relative aspect-[16/10] overflow-hidden border border-border bg-surface">
-                <Image
-                  src={product.image.src}
-                  alt={product.image.alt}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 58vw"
-                  priority
-                />
-                {product.image.illustrative ? (
-                  <figcaption className="absolute inset-x-0 bottom-0 bg-charcoal/75 px-4 py-2 text-xs text-white/90">
-                    Illustrative imagery — not a model-specific product photograph.
-                  </figcaption>
-                ) : null}
-              </figure>
+            <ProductGallery images={galleryImages} />
+
+            {overview.length > 0 ? (
+              <>
+                <h2 className="display h2 mt-10">Overview</h2>
+                {overview.map((paragraph) => (
+                  <p key={paragraph.slice(0, 40)} className="mt-4 text-steel">
+                    {paragraph}
+                  </p>
+                ))}
+              </>
+            ) : null}
+
+            {variants.length > 0 ? (
+              <>
+                <h2 className="display h2 mt-10">Product range</h2>
+                <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                  {variants.map((variant) => (
+                    <li key={variant.name} className="border border-border p-4">
+                      <p className="font-semibold text-charcoal">{variant.name}</p>
+                      {variant.description ? (
+                        <p className="mt-1 text-sm text-steel">{variant.description}</p>
+                      ) : null}
+                    </li>
+                  ))}
+                </ul>
+              </>
             ) : null}
 
             <h2 className="display h2 mt-10">Applications</h2>
@@ -124,16 +142,17 @@ export default async function ProductDetailPage({ params }: Props) {
               </>
             )}
 
-            {variants.length > 0 ? (
+            {standards.length > 0 ? (
               <>
-                <h2 className="display h2 mt-10">Product variants</h2>
-                <ul className="mt-4 space-y-3">
-                  {variants.map((variant) => (
-                    <li key={variant.name} className="border border-border p-4">
-                      <p className="font-semibold text-charcoal">{variant.name}</p>
-                      {variant.description ? (
-                        <p className="mt-1 text-sm text-steel">{variant.description}</p>
-                      ) : null}
+                <h2 className="display h2 mt-10">Standards commonly specified</h2>
+                <p className="mt-3 text-sm text-steel">
+                  Typical references for this equipment class. Conformity of a supplied
+                  item is confirmed by its own certificates, not by this list.
+                </p>
+                <ul className="mt-4 space-y-2">
+                  {standards.map((item) => (
+                    <li key={item} className="text-steel">
+                      {item}
                     </li>
                   ))}
                 </ul>
@@ -187,6 +206,22 @@ export default async function ProductDetailPage({ params }: Props) {
                 </p>
               </>
             )}
+
+            {faqs.length > 0 ? (
+              <>
+                <h2 className="display h2 mt-10">Frequently asked questions</h2>
+                <div className="mt-4 divide-y divide-border border border-border">
+                  {faqs.map((faq) => (
+                    <details key={faq.question} className="group p-4">
+                      <summary className="cursor-pointer font-semibold text-charcoal">
+                        {faq.question}
+                      </summary>
+                      <p className="mt-2 text-sm text-steel">{faq.answer}</p>
+                    </details>
+                  ))}
+                </div>
+              </>
+            ) : null}
           </div>
           <aside className="space-y-6 lg:col-span-5">
             <div className="border border-border p-5">
@@ -220,6 +255,18 @@ export default async function ProductDetailPage({ params }: Props) {
                 })}
               </ul>
             </div>
+            {rfqChecklist.length > 0 ? (
+              <div className="border border-border p-5">
+                <h2 className="display text-xl">What to include in your RFQ</h2>
+                <ul className="mt-3 space-y-2">
+                  {rfqChecklist.map((item) => (
+                    <li key={item} className="border-l-2 border-brand pl-3 text-sm text-steel">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
             <div className="border border-border bg-surface p-5">
               <h2 className="display text-xl">Request a quotation</h2>
               <p className="mt-2 text-sm text-steel">

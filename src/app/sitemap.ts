@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/company",
     "/company/hsseq",
+    "/company/certifications",
     "/company/partners",
     "/industries",
     "/capabilities",

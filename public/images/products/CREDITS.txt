@@ -1,0 +1,148 @@
+Product-type photographs sourced from Wikimedia Commons under free licences.
+They show the general type of equipment, NOT Drais Energy stock, specific OEM SKUs,
+or an endorsement by the photographer or any manufacturer pictured.
+Attribution is shown on each product page; keep it when reusing these files.
+
+ups-and-backup-power-1.jpg
+  File:MGE Uninterruptible Power Supply at NERSC.jpg
+  Author: Derrick Coetzee from Berkeley, CA, USA
+  Licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Source: https://commons.wikimedia.org/wiki/File:MGE_Uninterruptible_Power_Supply_at_NERSC.jpg
+
+ups-and-backup-power-2.jpg
+  File:UPS - uninterruptible power supply.JPG
+  Author: Work With Sounds
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:UPS_-_uninterruptible_power_supply.JPG
+
+ups-and-backup-power-3.jpg
+  File:UPS Power Management Module, racks with network cabling in NERSC data center.jpg
+  Author: Derrick Coetzee from Berkeley, CA, USA
+  Licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Source: https://commons.wikimedia.org/wiki/File:UPS_Power_Management_Module,_racks_with_network_cabling_in_NERSC_data_center.jpg
+
+cable-glands-and-cleats-1.jpg
+  File:Cable glands with bend protection.jpg
+  Author: Phiarc
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Cable_glands_with_bend_protection.jpg
+
+cable-glands-and-cleats-2.jpg
+  File:Cable glands06.jpg
+  Author: Leotard
+  Licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Source: https://commons.wikimedia.org/wiki/File:Cable_glands06.jpg
+
+cable-glands-and-cleats-3.jpg
+  File:M16 cable gland.jpg
+  Author: Phiarc
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:M16_cable_gland.jpg
+
+cable-trays-and-management-1.jpg
+  File:Cable tray with cables.jpg
+  Author: Santeri Viinamäki
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Cable_tray_with_cables.jpg
+
+cable-trays-and-management-2.jpg
+  File:Cable ladder01.jpg
+  Author: Leotard
+  Licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  Source: https://commons.wikimedia.org/wiki/File:Cable_ladder01.jpg
+
+cable-trays-and-management-3.jpg
+  File:Cable tray bozen.jpg
+  Author: Bartleby08
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Cable_tray_bozen.jpg
+
+motors-and-control-1.jpg
+  File:Silniki by Zureks.jpg
+  Author: Zureks
+  Licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  Source: https://commons.wikimedia.org/wiki/File:Silniki_by_Zureks.jpg
+
+motors-and-control-2.jpg
+  File:Mcc room.jpg
+  Author: Achim Hering
+  Licence: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  Source: https://commons.wikimedia.org/wiki/File:Mcc_room.jpg
+
+motors-and-control-3.jpg
+  File:Variable Frequency Drive (VFD) - 1.jpeg
+  Author: Suyash.dwivedi
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Variable_Frequency_Drive_(VFD)_-_1.jpeg
+
+earthing-and-lightning-protection-1.jpg
+  File:Ground rod installation.jpg
+  Author: Anibal Maysonet
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Ground_rod_installation.jpg
+
+earthing-and-lightning-protection-2.jpg
+  File:IMO SPD 40-275 Surge Protection Device E-Magnetica.jpg
+  Author: Stan Zurek, Editor-in-Chief of Encyclopedia Magnetica, E-Magnetica.pl
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:IMO_SPD_40-275_Surge_Protection_Device_E-Magnetica.jpg
+
+earthing-and-lightning-protection-3.jpg
+  File:New lightning conductor - geograph.org.uk - 6266685.jpg
+  Author: Bob Harvey
+  Licence: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+  Source: https://commons.wikimedia.org/wiki/File:New_lightning_conductor_-_geograph.org.uk_-_6266685.jpg
+
+fire-and-gas-instruments-1.jpg
+  File:UV-flame-detector-Flammenmelder-Minimax.jpg
+  Author: Thomas Dohrendorf
+  Licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  Source: https://commons.wikimedia.org/wiki/File:UV-flame-detector-Flammenmelder-Minimax.jpg
+
+fire-and-gas-instruments-2.jpg
+  File:Gas detector.jpg
+  Author: Cjp24
+  Licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  Source: https://commons.wikimedia.org/wiki/File:Gas_detector.jpg
+
+fire-and-gas-instruments-3.jpg
+  File:Detector for Gas.jpg
+  Author: Sansumaria at English Wikipedia
+  Licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  Source: https://commons.wikimedia.org/wiki/File:Detector_for_Gas.jpg
+
+industrial-lighting-1.jpg
+  File:LED floodlights.jpg
+  Author: Santeri Viinamäki
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:LED_floodlights.jpg
+
+industrial-lighting-2.jpg
+  File:Explosion-proof-light-SEGS23C2K-warning-light-02-big.jpg
+  Author: Graphicsclz
+  Licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  Source: https://commons.wikimedia.org/wiki/File:Explosion-proof-light-SEGS23C2K-warning-light-02-big.jpg
+
+industrial-lighting-3.jpg
+  File:Moscow, Novospassky Bridge - LED floodlights - heatsinks 01.jpg
+  Author: Retired electrician
+  Licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Source: https://commons.wikimedia.org/wiki/File:Moscow,_Novospassky_Bridge_-_LED_floodlights_-_heatsinks_01.jpg
+
+electronic-security-systems-1.jpg
+  File:CCTV camera in Poland (1).jpg
+  Author: MichalPL
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:CCTV_camera_in_Poland_(1).jpg
+
+electronic-security-systems-2.jpg
+  File:Fence-mounted perimeter intrusion detection system.jpg
+  Author: Jordan Long
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Fence-mounted_perimeter_intrusion_detection_system.jpg
+
+electronic-security-systems-3.jpg
+  File:Electronic access control (BSL3 Lab) using personal identification number (PIN).jpg
+  Author: Ca.garcia.s
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Electronic_access_control_(BSL3_Lab)_using_personal_identification_number_(PIN).jpg

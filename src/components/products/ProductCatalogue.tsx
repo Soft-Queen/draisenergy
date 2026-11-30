@@ -30,7 +30,7 @@ function ProductCard({ product }: { product: Product }) {
       {product.image ? (
         <CardMedia>
           <CardMediaImage
-            src={product.image.src}
+            src={product.image.thumbSrc ?? product.image.src}
             alt={product.image.alt}
             sizes="(max-width: 768px) 100vw, 50vw"
           />
@@ -65,7 +65,7 @@ export function ProductCatalogue() {
 
   return (
     <>
-      <div className="flex flex-wrap gap-2" role="list" aria-label="Product categories">
+      <nav className="flex flex-wrap gap-2" aria-label="Product categories">
         <Link
           href="/products"
           className={cn("chip-filter", !category && "chip-filter--active")}
@@ -86,7 +86,7 @@ export function ProductCatalogue() {
             {item.title}
           </Link>
         ))}
-      </div>
+      </nav>
 
       {products.length === 0 ? (
         <p className="card-static mt-10 border-dashed p-8 text-steel">
@@ -95,13 +95,19 @@ export function ProductCatalogue() {
           enquiry delivery is configured.
         </p>
       ) : (
-        <ul className="mt-10 grid gap-4 md:grid-cols-2">
-          {products.map((product) => (
-            <li key={product.slug}>
-              <ProductCard product={product} />
-            </li>
-          ))}
-        </ul>
+        <>
+          <p className="mt-6 text-xs text-steel">
+            Photos show representative equipment types, not Drais stock or specific
+            models. Photo credits are listed on each product page.
+          </p>
+          <ul className="mt-4 grid gap-4 md:grid-cols-2">
+            {products.map((product) => (
+              <li key={product.slug}>
+                <ProductCard product={product} />
+              </li>
+            ))}
+          </ul>
+        </>
       )}
     </>
   );

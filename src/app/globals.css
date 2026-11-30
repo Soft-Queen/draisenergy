@@ -557,3 +557,10 @@ body {
   overflow: hidden;
   border-radius: var(--radius-md);
 }
+
+/* Certificate previews are for on-screen viewing; leave them out of printouts. */
+@media print {
+  .cert-protected {
+    display: none !important;
+  }
+}

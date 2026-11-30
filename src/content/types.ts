@@ -59,11 +59,41 @@ export type ProductAvailability =
   | "sourced-on-request"
   | "unconfirmed";
 
+/** Attribution for third-party, freely licensed imagery (e.g. Wikimedia Commons). */
+export interface ImageCredit {
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+}
+
 export interface ProductImage {
   src: string;
   alt: string;
   /** True when the asset is stock/illustrative, not a Drais or OEM product photo. */
   illustrative: boolean;
+  /** Required whenever the licence demands attribution (CC BY / CC BY-SA). */
+  credit?: ImageCredit;
+  /** ~640px variant for thumbnails/cards (static export serves files unoptimised). */
+  thumbSrc?: string;
+}
+
+export interface ProductFaq {
+  question: string;
+  answer: string;
+}
+
+/**
+ * Educational, product-type level detail. Describes the general equipment class and
+ * the standards it is commonly specified against — never Drais stock, SKUs or ratings.
+ */
+export interface ProductDetails {
+  gallery: ProductImage[];
+  overview: string[];
+  variants: ProductVariant[];
+  standards: string[];
+  rfqChecklist: string[];
+  faqs: ProductFaq[];
 }
 
 export interface ProductVariant {
@@ -100,6 +130,14 @@ export interface Product extends ContentMeta {
   /** Category-appropriate imagery; prefer approved OEM/product photos when available. */
   image?: ProductImage;
   variants?: ProductVariant[];
+  /** Additional product-type photos shown under the hero image. */
+  gallery?: ProductImage[];
+  overview?: string[];
+  /** Standards commonly referenced for this equipment class (not a compliance claim). */
+  standards?: string[];
+  /** What a buyer should include in an RFQ for this product. */
+  rfqChecklist?: string[];
+  faqs?: ProductFaq[];
   specifications?: ProductSpecification[];
   documents?: ProductDocument[];
   manufacturers?: ProductManufacturer[];
@@ -157,4 +195,7 @@ export interface Credential {
   name: string;
   publicationState: PublicationState;
   note: string;
+  issuer?: string;
+  /** ISO date; shown so visitors can see the certificate is current. */
+  validUntil?: string;
 }

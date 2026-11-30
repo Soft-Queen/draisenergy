@@ -28,8 +28,12 @@ export function SiteHeader() {
     };
   }, [open]);
 
+  // Return focus to the menu button only when the menu closes — not on first render,
+  // which would pull focus away from wherever the user is on every page load.
+  const wasOpen = useRef(false);
   useEffect(() => {
-    if (!open) menuButtonRef.current?.focus();
+    if (wasOpen.current && !open) menuButtonRef.current?.focus();
+    wasOpen.current = open;
   }, [open]);
 
   return (

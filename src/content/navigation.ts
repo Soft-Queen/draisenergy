@@ -26,6 +26,11 @@ export const primaryNav: NavGroup[] = [
         description: "Quality, safety and credentials under review",
       },
       {
+        label: "Certificates",
+        href: "/company/certifications",
+        description: "View company certificates online",
+      },
+      {
         label: "Partners",
         href: "/company/partners",
         description: "Manufacturer and project relationships",

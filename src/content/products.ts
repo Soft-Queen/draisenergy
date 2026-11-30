@@ -1,3 +1,4 @@
+import { productDetails } from "./product-details";
 import type { Product, ProductCategorySlug } from "./types";
 
 export const productCategories: {
@@ -43,11 +44,12 @@ export const productCategories: {
 ];
 
 /**
- * Product imagery uses licensed illustrative stock already in `public/images/`.
+ * Base records keep the original stock image as a fallback. Product-type photos and
+ * detail come from `product-details.ts` (Wikimedia Commons, credited per image).
  * These do NOT depict specific OEM SKUs or Drais inventory — replace with approved
  * product photography before claiming model-accurate visuals.
  */
-export const products: Product[] = [
+const baseProducts: Product[] = [
   {
     id: "prod-ups",
     slug: "ups-and-backup-power",
@@ -285,6 +287,26 @@ export const products: Product[] = [
     manufacturers: [],
   },
 ];
+
+/**
+ * Merge product-type detail and photography. The first gallery photo becomes the
+ * hero/card image; the rest render as the detail-page gallery.
+ */
+export const products: Product[] = baseProducts.map((product) => {
+  const details = productDetails[product.slug];
+  if (!details) return product;
+  const [hero, ...gallery] = details.gallery;
+  return {
+    ...product,
+    image: hero ?? product.image,
+    gallery,
+    overview: details.overview,
+    variants: details.variants,
+    standards: details.standards,
+    rfqChecklist: details.rfqChecklist,
+    faqs: details.faqs,
+  };
+});
 
 export function getProduct(slug: string) {
   return products.find((item) => item.slug === slug);

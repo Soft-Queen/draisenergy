@@ -55,6 +55,9 @@ export default function HsseqPage() {
                 </li>
               ))}
             </ul>
+            <div className="mt-6">
+              <Button href="/company/certifications">View certificates</Button>
+            </div>
           </div>
         </div>
       </section>
