@@ -5,14 +5,9 @@ const axe = (page: Page) =>
   new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa"]);
 
 test.describe("product detail", () => {
-  test("gallery switches photos and labels them as representative, with credit", async ({ page }) => {
+  test("gallery switches photos without captions; credits live on /image-credits", async ({ page }) => {
     await page.goto("/products/motors-and-control");
-    const caption = page.locator("figure figcaption").first();
-    await expect(caption).toContainText("not Drais stock");
-    await expect(caption.getByRole("link", { name: /CC BY/ })).toHaveAttribute(
-      "href",
-      /creativecommons\.org/,
-    );
+    await expect(page.locator("figure figcaption")).toHaveCount(0);
 
     const second = page.getByRole("button", { name: /Show photo 2/ });
     await second.click();
@@ -22,11 +17,16 @@ test.describe("product detail", () => {
     for (const heading of ["Overview", "Product range", "Standards commonly specified"]) {
       await expect(page.getByRole("heading", { name: heading })).toBeVisible();
     }
+
+    await page.goto("/image-credits");
+    await expect(page.getByText(/not Drais Energy stock/)).toBeVisible();
+    const credits = page.getByRole("region", { name: "Motors & control systems" });
+    await expect(credits.getByRole("link", { name: /CC BY/ })).toHaveCount(3);
   });
 
   test("axe scan on catalogue, product detail and certificates", async ({ page }) => {
     test.slow(); // three full-page axe scans
-    for (const path of ["/products", "/products/ups-and-backup-power", "/company/certifications"]) {
+    for (const path of ["/products", "/products/ups-and-backup-power", "/company/certifications", "/image-credits"]) {
       await page.goto(path);
       const results = await axe(page).analyze();
       expect(results.violations, `${path}\n${JSON.stringify(results.violations, null, 2)}`).toEqual([]);

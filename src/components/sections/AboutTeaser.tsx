@@ -32,9 +32,6 @@ export function AboutTeaser() {
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
-            <figcaption className="mt-3 text-sm text-steel">
-              Representative industrial photography.
-            </figcaption>
           </figure>
         </Reveal>
       </div>

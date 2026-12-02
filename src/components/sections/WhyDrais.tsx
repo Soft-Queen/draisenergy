@@ -24,9 +24,6 @@ export function WhyDrais() {
                 sizes="(max-width: 1024px) 100vw, 40vw"
               />
             </div>
-            <figcaption className="mt-3 text-sm text-steel">
-              Illustrative detail imagery for technical character.
-            </figcaption>
           </figure>
         </Reveal>
 

@@ -126,9 +126,6 @@ export default async function IndustryDetailPage({ params }: Props) {
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />
               </div>
-              <figcaption className="mt-2 text-sm text-steel">
-                Representative industry photography.
-              </figcaption>
             </figure>
 
             <div className="border border-border p-5">

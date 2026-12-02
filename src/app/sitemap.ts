@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
     "/request-a-quote",
     "/privacy",
+    "/image-credits",
   ];
 
   const dynamic = [

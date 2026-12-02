@@ -1,0 +1,82 @@
+Capability photographs sourced from Wikimedia Commons under free licences or public domain.
+They illustrate the general type of work, NOT Drais Energy staff, sites or projects,
+and imply no endorsement by the photographer, agency or organisation pictured.
+Attribution is shown on each capability page; keep it when reusing these files.
+
+engineering-and-design-1.jpg
+  File:Kyle Stone, Civil Engineer, going over plans with a consulting building inspector at the YACC Camp project site (50376401627).jpg
+  Author: YellowstoneNPS
+  Licence: Public domain
+  Source: https://commons.wikimedia.org/wiki/File:Kyle_Stone,_Civil_Engineer,_going_over_plans_with_a_consulting_building_inspector_at_the_YACC_Camp_project_site_(50376401627).jpg
+
+engineering-and-design-2.jpg
+  File:Electrical Single Line Diagram Primary & Secondary Electrical Distribution System, October 4, 1972 - DPLA - 0fed242ebf55778b72033f7eebbe132f.tiff
+  Author: Department of Homeland Security. U.S. Coast Guard. 3/1/2003
+  Licence: Public domain
+  Source: https://commons.wikimedia.org/wiki/File:Electrical_Single_Line_Diagram_Primary_&_Secondary_Electrical_Distribution_System,_October_4,_1972_-_DPLA_-_0fed242ebf55778b72033f7eebbe132f.tiff
+
+procurement-and-supply-1.jpg
+  File:Shipping container stacks - Port of Rotterdam - 2017 - 1.jpg
+  Author: AgainErick
+  Licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source: https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_1.jpg
+
+construction-and-installation-1.jpg
+  File:Electrician installing cables in a substation room of the future passenger concourse. (CM014B, 11-28-2018) (31180259657).jpg
+  Author: MTA Capital Construction Mega Projects
+  Licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source: https://commons.wikimedia.org/wiki/File:Electrician_installing_cables_in_a_substation_room_of_the_future_passenger_concourse._(CM014B,_11-28-2018)_(31180259657).jpg
+
+construction-and-installation-2.jpg
+  File:Installation of a cable tray in a communication room of a power substation in Queens. (CS179, 07-16-18) (43485771402).jpg
+  Author: MTA Capital Construction Mega Projects
+  Licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source: https://commons.wikimedia.org/wiki/File:Installation_of_a_cable_tray_in_a_communication_room_of_a_power_substation_in_Queens._(CS179,_07-16-18)_(43485771402).jpg
+
+testing-and-commissioning-1.jpg
+  File:Megger testing of main breakers in a power substation in Queens. 07-23-2019 (48382832981).jpg
+  Author: MTA Capital Construction Mega Projects
+  Licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source: https://commons.wikimedia.org/wiki/File:Megger_testing_of_main_breakers_in_a_power_substation_in_Queens._07-23-2019_(48382832981).jpg
+
+testing-and-commissioning-2.jpg
+  File:Systems testing in the service switchgear room of a power substation located in Queens. (CS179, 08-13-2018) (44048210052).jpg
+  Author: MTA Capital Construction Mega Projects
+  Licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source: https://commons.wikimedia.org/wiki/File:Systems_testing_in_the_service_switchgear_room_of_a_power_substation_located_in_Queens._(CS179,_08-13-2018)_(44048210052).jpg
+
+operations-and-maintenance-1.jpg
+  File:31st CES, CEMIRT, supply power to 31 FW (7338364).jpg
+  Author: U.S. Air Force photo by Senior Airman Brooke Keisler
+  Licence: Public domain
+  Source: https://commons.wikimedia.org/wiki/File:31st_CES,_CEMIRT,_supply_power_to_31_FW_(7338364).jpg
+
+operations-and-maintenance-2.jpg
+  File:Checking generator with multimeter.jpg
+  Author: U.S. Air Force photo by Airman 1st Class Franklin R. Ramos
+  Licence: Public domain
+  Source: https://commons.wikimedia.org/wiki/File:Checking_generator_with_multimeter.jpg
+
+consultancy-and-training-1.jpg
+  File:75 construction workers in Lawrenceville, Ga., participated in a two-hour fall safety training with OSHA at a Barton Malow construction site. (14405739564).jpg
+  Author: US Department of Labor
+  Licence: Public domain
+  Source: https://commons.wikimedia.org/wiki/File:75_construction_workers_in_Lawrenceville,_Ga.,_participated_in_a_two-hour_fall_safety_training_with_OSHA_at_a_Barton_Malow_construction_site._(14405739564).jpg
+
+critical-infrastructure-and-security-1.jpg
+  File:Technician with laptop working on server rack at NERSC.jpg
+  Author: Derrick Coetzee from Berkeley, CA, USA
+  Licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Source: https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg
+
+critical-infrastructure-and-security-2.jpg
+  File:CCTV cameras in Mumbai.jpg
+  Author: Punit Rajpal
+  Licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Source: https://commons.wikimedia.org/wiki/File:CCTV_cameras_in_Mumbai.jpg
+
+critical-infrastructure-and-security-3.jpg
+  File:Layout and installation of the access control and security system in a power substation in Queens. 09-03-2019 (48688958903).jpg
+  Author: MTA Capital Construction Mega Projects
+  Licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source: https://commons.wikimedia.org/wiki/File:Layout_and_installation_of_the_access_control_and_security_system_in_a_power_substation_in_Queens._09-03-2019_(48688958903).jpg

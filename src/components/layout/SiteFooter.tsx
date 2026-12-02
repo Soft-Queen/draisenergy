@@ -80,12 +80,20 @@ export function SiteFooter() {
           <p>
             © 2010–2026 {site.legalName}. All rights reserved.
           </p>
-          <Link
-            href="/privacy"
-            className="text-white/80 underline-offset-4 hover:underline"
-          >
-            Privacy notice
-          </Link>
+          <div className="flex gap-5">
+            <Link
+              href="/image-credits"
+              className="text-white/80 underline-offset-4 hover:underline"
+            >
+              Image credits
+            </Link>
+            <Link
+              href="/privacy"
+              className="text-white/80 underline-offset-4 hover:underline"
+            >
+              Privacy notice
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

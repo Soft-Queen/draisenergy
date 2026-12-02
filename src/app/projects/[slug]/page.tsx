@@ -105,9 +105,6 @@ export default async function ProjectDetailPage({ params }: Props) {
                     sizes="(max-width: 1024px) 100vw, 40vw"
                   />
                 </div>
-                <figcaption className="mt-2 text-sm text-steel">
-                  Illustrative imagery only.
-                </figcaption>
               </figure>
             ) : null}
             {industry ? (

@@ -5,45 +5,12 @@ import { useState } from "react";
 import { cn } from "@/lib/cn";
 import type { ProductImage } from "@/content/types";
 
-function Credit({ image }: { image: ProductImage }) {
-  if (!image.credit) return null;
-  const { author, license, licenseUrl, sourceUrl } = image.credit;
-  return (
-    <>
-      Photo:{" "}
-      <a
-        href={sourceUrl}
-        className="underline underline-offset-2"
-        rel="noopener noreferrer"
-        target="_blank"
-      >
-        {author}
-      </a>{" "}
-      via Wikimedia Commons,{" "}
-      <a
-        href={licenseUrl}
-        className="underline underline-offset-2"
-        rel="noopener noreferrer license"
-        target="_blank"
-      >
-        {license}
-      </a>
-    </>
-  );
-}
-
-const DEFAULT_NOTE =
-  "Representative photo of this product type — not Drais stock or a specific model. Brands visible in photos do not indicate a supply relationship.";
-
 export function ProductGallery({
   images,
-  note = DEFAULT_NOTE,
   label = "Product photos",
 }: {
   images: ProductImage[];
-  /** Caption shown before the credit when an image is illustrative. */
-  note?: string;
-  /** Accessible name for the thumbnail list. */
+  /** Accessible name for the thumbnail list. Credits live on /image-credits. */
   label?: string;
 }) {
   const [active, setActive] = useState(0);
@@ -64,12 +31,6 @@ export function ProductGallery({
             priority={active === 0}
           />
         </div>
-        <figcaption className="mt-2 text-xs text-steel">
-          {current.illustrative
-            ? `${note} `
-            : null}
-          <Credit image={current} />
-        </figcaption>
       </figure>
 
       {images.length > 1 ? (

@@ -54,6 +54,33 @@ export interface Capability extends ContentMeta {
   highlights: string[];
 }
 
+export interface CapabilityScopeItem {
+  name: string;
+  description: string;
+}
+
+export interface CapabilityStep {
+  title: string;
+  description: string;
+}
+
+/**
+ * Detail shown on each capability page. Photography is representative (Wikimedia
+ * Commons) and never shows Drais staff, sites or project work.
+ */
+export interface CapabilityDetails {
+  gallery: ProductImage[];
+  overview: string[];
+  scope: CapabilityScopeItem[];
+  process: CapabilityStep[];
+  deliverables: string[];
+  /** What a client should share to start an enquiry for this capability. */
+  enquiryChecklist: string[];
+  faqs: ProductFaq[];
+  /** Partner ids (see content/partners.ts) whose brands this capability commonly handles. */
+  partnerIds: string[];
+}
+
 export type ProductAvailability =
   | "stocked-locally"
   | "sourced-on-request"
